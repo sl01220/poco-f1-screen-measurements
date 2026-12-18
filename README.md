@@ -35,8 +35,10 @@ In the device overlay (`overlay/frameworks/base/core/res/res/values/config.xml`)
 ## Screen corners
 | Corner | Measured | Android overlay |
 |---|---|---|
-| Top-left / top-right | radius **~105–106 px** | 104 |
-| Bottom-left / bottom-right | not measured yet | 0 |
+| Top-left / top-right | radius **~105–106 px** (camera + overlay tests) | 104 |
+| Bottom-left / bottom-right | radius **~105 px** (1 px line checked by eye) | 0 |
+
+All four corners are rounded with the same ~105 px radius. Android's overlay treats the bottom ones as square.
 
 ## How it was measured
 1. A small calibration app ([`tool/notchcal`](tool/notchcal)) draws test patterns full screen, *including the cutout area*. It also shoots the **front camera** while the phone faces a mirror, all driven over `adb`:

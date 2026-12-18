@@ -1,20 +1,23 @@
 {
+ "note": "Display corner radii in px. Top: camera measurement plus overlay tests. Bottom: a 1 px line at r=105 checked by eye on the device and following the edge.",
  "top_left": {
-  "radius_px": "105-106 (measured)",
+  "radius_px": 105,
+  "measured_range": "105-106",
   "android_overlay": 104
  },
  "top_right": {
-  "radius_px": "105-106 (measured)",
+  "radius_px": 105,
+  "measured_range": "105-106",
   "android_overlay": 104
  },
  "bottom_left": {
-  "radius_px": null,
-  "android_overlay": 0,
-  "status": "not measured yet"
+  "radius_px": 105,
+  "method": "eye check of 1 px line",
+  "android_overlay": 0
  },
  "bottom_right": {
-  "radius_px": null,
-  "android_overlay": 0,
-  "status": "not measured yet"
+  "radius_px": 105,
+  "method": "eye check of 1 px line",
+  "android_overlay": 0
  }
 }
