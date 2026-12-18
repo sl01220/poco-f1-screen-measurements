@@ -1,0 +1,20 @@
+{
+ "top_left": {
+  "radius_px": "105-106 (measured)",
+  "android_overlay": 104
+ },
+ "top_right": {
+  "radius_px": "105-106 (measured)",
+  "android_overlay": 104
+ },
+ "bottom_left": {
+  "radius_px": null,
+  "android_overlay": 0,
+  "status": "not measured yet"
+ },
+ "bottom_right": {
+  "radius_px": null,
+  "android_overlay": 0,
+  "status": "not measured yet"
+ }
+}

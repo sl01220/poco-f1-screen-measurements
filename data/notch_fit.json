@@ -1,0 +1,9 @@
+{
+ "note": "Parametric approximation (rms ~0.8 px before the final 1 px corner tuning). The polygon is authoritative.",
+ "centre_x": 539.3,
+ "depth_px": 86,
+ "side_half_width_px": 272.44,
+ "side_width_px": 544.9,
+ "shoulder_radius_px": 22.58,
+ "bottom_corner_radius_px": 59.05
+}
